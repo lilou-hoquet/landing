@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vinted Clone</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+
+  <div class="navbar">
+    <div class="logo-section">
+      <img src="images/logo.png" class="logo">
+      <span class="site-name">Vinted</span>
+    </div>
+
+  </div>
+
+  
+  <div class="banner">
+    <div class="container">
+      <h1>Buy & Sell Clothes</h1>
+      <h2>Find unique items at low prices</h2>
+
+      
+   <button class="btn-blue" id="startBtn">Start shopping</button>
+        Start shopping
+      </a>
+
+    </div>
+  </div>
+
+  
+  <div class="container">
+    <h2>Latest items</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <img src="images/manteau.png">
+        <h3>Jacket</h3>
+        <p>20€</p>
+      </div>
+
+      <div class="card">
+        <img src="images/shoes.png">
+        <h3>Shoes</h3>
+        <p>35€</p>
+      </div>
+
+      <div class="card">
+        <img src="images/tee.png">
+        <h3>T-shirt</h3>
+        <p>10€</p>
+      </div>
+
+      <div class="card">
+        <img src="images/bag.png">
+        <h3>Bag</h3>
+        <p>25€</p>
+      </div>
+
+    </div>
+
+    
+  <div id="quiz" style="visibility: hidden; height: 0; overflow: hidden; margin-top: 30px;">
+  <div data-tf-live="01KN6W1JW97SJ3DVAN1WPGJB3V"></div>
+</div>
+
+<script src="https://embed.typeform.com/next/embed.js"></script>
+
+<script>
+  window.onload = function() {
+    document.getElementById("startBtn").addEventListener("click", function() {
+      const quiz = document.getElementById("quiz");
+      quiz.style.visibility = "visible";
+      quiz.style.height = "500px"; 
+    });
+  };
+</script>
+
+  
+  
+  
+
+</body>
+</html>
